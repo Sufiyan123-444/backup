@@ -1,0 +1,780 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family:arial;
+    border: border-box;
+}
+.navbar{
+    height: 80px;
+    background-color: #0f1111;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.nav-logo{
+    height: 50px;
+    width:100px;
+}
+
+.logo{
+    background-image: url("amazon_logo.png");
+    background-size: cover;
+    height:50px;
+    width:100%; 
+}
+ .border{
+    border: 1.5px solid transparent;
+ }
+.border:hover{
+    border:1.5px solid white;
+}
+/** box **/
+.add-first{
+    color: #cccccc;
+    font-size: 0.80rem;
+    margin-left: 15px;
+}
+.add-second{
+    font-size:1rem;
+    margin-left: 4px;
+    
+}
+.add-icon{
+    display:flex;
+    align-items: center;
+}
+/** box3**/
+.nav-search{
+    display: flex;
+}
+.nav-search{
+    display: flex;
+    justify-content: space-evenly;
+    background-color: pink;
+    width: 620px;
+    height: 40px;
+    border-radius: 4px;
+}
+.search-select{
+    background-color: #f3f3f3;
+    width:80px;
+    text-align: center;
+    border-top-left-radius: 4px;
+    border-bottom-left-radius: 4px;
+    border: none;
+
+}
+.search-input{
+    width: 100%;
+    font-size: 1rem;
+    border:none;
+}
+.search-icons{
+    width: 45px;
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    font-size:1.2rem;
+    background-color: rgba(255, 153, 0, 0.884);
+     border-top-right-radius: 4px;
+    border-bottom-right-radius: 4px;
+    color:#0f1111
+}
+.nav-search:hover{
+    border:2px solid orange;
+}
+
+/** box4**/
+span{
+    font-size: 0.7rem;
+}
+.nav-second{
+    font-size:0.85rem;
+    font-weight: 700;
+}
+/** box5**/
+.nav-cart i{
+    font-size: 35px;
+}
+.nav-cart{
+    font-size:0.85rem;
+    font-weight: 700;
+}
+/** panel**/
+.panel{
+    height: 40px;
+    background-color: #222f3d;
+    display: flex;
+    color: white;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.panel-ops p{
+    display: inline;
+    margin-left: 15px;
+}
+.panel-ops{
+    width: 70%;
+    font-size: 0.85rem;
+}
+.panel-deales{
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+/** hero section **/
+.hero-section{
+    background-image: url("hero_image.jpg");
+    background-size: cover;
+    height: 350px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+}
+.hero-msg{
+    background-color: white;
+    color: black;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.85rem;
+    width:80%;
+    margin-bottom: 25px;
+}
+.hero-msg a{
+    color: #007185;
+}
+/** shop section **/
+.shop-section{
+    display: flex;
+    justify-content: space-evenly;
+    background-color: #e2e7e6;
+}
+.box{
+    /* border:2px solid black; */
+    height:400px;
+    width:23%;
+    background-color: white;
+    padding: 20px 0px 15px;
+    margin-top: 5px;
+}
+.box-img{
+    height: 300px;
+    background-size: cover;
+    margin-top:1rem;
+    margin-bottom:1rem;
+}
+.box-content{
+    margin-left: 1rem;
+    margin-right: 1rem;
+}
+.box-content p{
+    color: #007185;
+}
+/** contact section **/
+.contact-section {
+    background-color: #f3f3f3;
+    padding: 50px 20px;
+    margin-top: 15px;
+}
+
+.contact-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.contact-container h2 {
+    text-align: center;
+    font-size: 2rem;
+    color: #0f1111;
+    margin-bottom: 40px;
+}
+
+.contact-content {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.contact-info {
+    flex: 1;
+    min-width: 300px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: flex-start;
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.contact-item i {
+    font-size: 24px;
+    color: #ff9900;
+    margin-right: 15px;
+    margin-top: 5px;
+}
+
+.contact-details h3 {
+    color: #0f1111;
+    font-size: 1.1rem;
+    margin-bottom: 8px;
+}
+
+.contact-details p {
+    color: #565959;
+    font-size: 0.9rem;
+    margin: 4px 0;
+    line-height: 1.5;
+}
+
+.contact-form {
+    flex: 1;
+    min-width: 300px;
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.contact-form h3 {
+    color: #0f1111;
+    font-size: 1.3rem;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    font-family: Arial, sans-serif;
+    transition: border-color 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #ff9900;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #ff9900;
+    color: #0f1111;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.submit-btn:hover {
+    background-color: #ec8700;
+}
+
+/** footer **/
+footer{
+    margin-top: 15px;
+}
+.foot-panel{
+    background-color: #37475a;
+    color:white;
+    height:50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size:0.85rem;
+}
+.foot-panel2{
+    background-color: #222f3d;
+    color:white;
+    height: 500px;
+    display: flex;
+    justify-content: space-evenly;
+}
+ul{
+    margin-top: 20px;
+}
+ul a{
+    display: block;
+    font-size:0.85rem;
+    margin-top: 10px;
+    color: #dddddd;
+}
+.foot-panel3{
+    background-color: #222f3d;
+    color:white;
+    border:0.5px solid white;
+    height: 70PX;
+     display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.logo{
+    background-image: url("amazon_logo.png");
+    background-size: cover;
+    height:50px;
+    width:100px; 
+}
+.foot-panel4{
+    background-color: #0f1111;
+    color: white;
+    height: 80px;
+    font-size: 0.7rem;
+    text-align: center;
+}
+.pages{
+    padding-top: 15px;
+}
+.copyright{
+    padding-top:5px;
+}
+
+/* ============================================
+   RESPONSIVE DESIGN - MEDIA QUERIES
+   ============================================ */
+
+/* Tablet - Large (1024px and below) */
+@media screen and (max-width: 1024px) {
+    .navbar {
+        height: auto;
+        padding: 10px 5px;
+    }
+    
+    .nav-search {
+        width: 400px;
+    }
+    
+    .shop-section {
+        flex-wrap: wrap;
+        padding: 10px;
+    }
+    
+    .box {
+        width: 48%;
+        margin-bottom: 15px;
+    }
+    
+    .contact-content {
+        gap: 20px;
+    }
+}
+
+/* Tablet - Small (768px and below) */
+@media screen and (max-width: 768px) {
+    .navbar {
+        flex-wrap: wrap;
+        height: auto;
+        padding: 10px;
+    }
+    
+    .nav-logo {
+        width: 80px;
+        height: 40px;
+    }
+    
+    .logo {
+        height: 40px;
+    }
+    
+    .nav-address {
+        font-size: 0.7rem;
+    }
+    
+    .add-first {
+        font-size: 0.6rem;
+    }
+    
+    .add-second {
+        font-size: 0.8rem;
+    }
+    
+    .nav-search {
+        width: 100%;
+        order: 3;
+        margin-top: 10px;
+    }
+    
+    .search-select {
+        width: 60px;
+        font-size: 0.8rem;
+    }
+    
+    .search-input {
+        font-size: 0.9rem;
+    }
+    
+    .nav-singin,
+    .nav-returns {
+        font-size: 0.7rem;
+    }
+    
+    .nav-cart {
+        font-size: 0.7rem;
+    }
+    
+    .nav-cart i {
+        font-size: 25px;
+    }
+    
+    .panel {
+        height: auto;
+        flex-wrap: wrap;
+        padding: 10px 5px;
+    }
+    
+    .panel-ops {
+        width: 100%;
+        margin-top: 10px;
+        text-align: center;
+    }
+    
+    .panel-ops p {
+        margin-left: 10px;
+        font-size: 0.75rem;
+    }
+    
+    .panel-deales {
+        width: 100%;
+        text-align: center;
+        margin-top: 10px;
+        font-size: 0.8rem;
+    }
+    
+    .hero-section {
+        height: 250px;
+    }
+    
+    .hero-msg {
+        width: 90%;
+        font-size: 0.75rem;
+        height: auto;
+        padding: 10px;
+        margin-bottom: 15px;
+    }
+    
+    .box {
+        width: 48%;
+        height: auto;
+        min-height: 350px;
+    }
+    
+    .box-img {
+        height: 200px;
+    }
+    
+    .foot-panel2 {
+        flex-wrap: wrap;
+        height: auto;
+        padding: 20px;
+    }
+    
+    .foot-panel2 ul {
+        width: 45%;
+        margin-bottom: 20px;
+    }
+    
+    .contact-section {
+        padding: 30px 15px;
+    }
+    
+    .contact-container h2 {
+        font-size: 1.6rem;
+        margin-bottom: 30px;
+    }
+    
+    .contact-content {
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    .contact-info,
+    .contact-form {
+        min-width: 100%;
+    }
+    
+    .contact-form {
+        padding: 20px;
+    }
+}
+
+/* Mobile - Large (480px and below) */
+@media screen and (max-width: 480px) {
+    .navbar {
+        justify-content: space-between;
+        padding: 8px;
+    }
+    
+    .nav-logo {
+        width: 70px;
+        height: 35px;
+    }
+    
+    .logo {
+        height: 35px;
+    }
+    
+    .nav-address {
+        display: none;
+    }
+    
+    .nav-search {
+        width: 100%;
+        height: 35px;
+        order: 3;
+        margin-top: 8px;
+    }
+    
+    .search-select {
+        width: 50px;
+        font-size: 0.7rem;
+    }
+    
+    .search-input {
+        font-size: 0.85rem;
+    }
+    
+    .search-icons {
+        width: 40px;
+        font-size: 1rem;
+    }
+    
+    .nav-singin,
+    .nav-returns {
+        font-size: 0.6rem;
+        padding: 5px;
+    }
+    
+    .nav-second {
+        font-size: 0.7rem;
+    }
+    
+    .nav-cart {
+        font-size: 0.65rem;
+        padding: 5px;
+    }
+    
+    .nav-cart i {
+        font-size: 20px;
+    }
+    
+    .panel {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 8px;
+    }
+    
+    .panel-all {
+        margin-bottom: 8px;
+        font-size: 0.85rem;
+    }
+    
+    .panel-ops {
+        display: flex;
+        flex-wrap: wrap;
+        font-size: 0.7rem;
+    }
+    
+    .panel-ops p {
+        margin-left: 8px;
+        margin-bottom: 5px;
+    }
+    
+    .panel-deales {
+        font-size: 0.75rem;
+        margin-top: 8px;
+    }
+    
+    .hero-section {
+        height: 180px;
+    }
+    
+    .hero-msg {
+        width: 95%;
+        font-size: 0.7rem;
+        padding: 8px;
+        margin-bottom: 10px;
+    }
+    
+    .shop-section {
+        flex-direction: column;
+        padding: 10px;
+    }
+    
+    .box {
+        width: 100%;
+        height: auto;
+        min-height: 320px;
+        margin-bottom: 15px;
+    }
+    
+    .box-img {
+        height: 220px;
+    }
+    
+    .box-content {
+        margin-left: 0.8rem;
+        margin-right: 0.8rem;
+    }
+    
+    .box-content h2 {
+        font-size: 1.2rem;
+    }
+    
+    .foot-panel {
+        height: auto;
+        padding: 15px;
+        font-size: 0.8rem;
+        text-align: center;
+    }
+    
+    .foot-panel2 {
+        flex-direction: column;
+    
+    .contact-section {
+        padding: 20px 10px;
+    }
+    
+    .contact-container h2 {
+        font-size: 1.4rem;
+        margin-bottom: 20px;
+    }
+    
+    .contact-item {
+        padding: 15px;
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .contact-item i {
+        margin-right: 0;
+        margin-bottom: 10px;
+        font-size: 28px;
+    }
+    
+    .contact-form {
+        padding: 15px;
+    }
+    
+    .contact-form h3 {
+        font-size: 1.1rem;
+    }
+    
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        padding: 10px;
+        font-size: 0.85rem;
+    }
+        padding: 15px;
+    }
+    
+    .foot-panel2 ul {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+    
+    .foot-panel3 {
+        height: auto;
+        padding: 15px;
+    }
+    
+    .foot-panel3 .logo {
+        width: 80px;
+        height: 40px;
+    }
+    
+    .foot-panel4 {
+        height: auto;
+        padding: 15px;
+        font-size: 0.65rem;
+    }
+}
+
+/* Mobile - Extra Small (320px and below) */
+@media screen and (max-width: 320px) {
+    .navbar {
+        padding: 5px;
+    }
+    
+    .nav-logo {
+        width: 60px;
+        height: 30px;
+    }
+    
+    .logo {
+        height: 30px;
+    }
+    
+    .nav-search {
+        height: 32px;
+    }
+    
+    .search-select {
+        width: 45px;
+        font-size: 0.65rem;
+    }
+    
+    .search-input {
+        font-size: 0.75rem;
+    }
+    
+    .search-icons {
+        width: 35px;
+    }
+    
+    .nav-singin,
+    .nav-returns,
+    .nav-cart {
+        font-size: 0.55rem;
+    }
+    
+    .nav-cart i {
+        font-size: 18px;
+    }
+    
+    .panel-ops p {
+        font-size: 0.65rem;
+        margin-left: 5px;
+    }
+    
+    .hero-section {
+        height: 150px;
+    }
+    
+    .hero-msg {
+        font-size: 0.65rem;
+        padding: 6px;
+    }
+    
+    .box {
+        min-height: 280px;
+    }
+    
+    .box-img {
+        height: 180px;
+    }
+    
+    .box-content h2 {
+        font-size: 1rem;
+    }
+}
